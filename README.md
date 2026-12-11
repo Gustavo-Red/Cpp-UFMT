@@ -31,3 +31,15 @@ g++ nome_do_arquivo.cpp -o nome_do_arquivo
 
 - Curso: Ciências da Computação — UFMT/CUA
 - Disciplina: Programação II
+
+## Estrutura do repositório
+
+| Pasta | Conteúdo |
+|---|---|
+| `fundamentos/` | Primeiros programas, expressões, decisão (`if`/`switch`), repetição (`for`/`while`) e funções |
+| `lista04_tipos_estruturados/` | `struct`, `enum` e estruturas de dados simples |
+| `lista05_ponteiros/` | Ponteiros, aritmética de ponteiros, `new`/`delete` |
+| `lista06_smart_pointers/` | `unique_ptr`, `shared_ptr`, `weak_ptr` (e listas, filas e pilhas) |
+| `lista07_classes/` | Classes, encapsulamento, construtores |
+| `lista08_construtores_e_operadores/` | Cópia profunda, destrutores, sobrecarga de operadores |
+| `lista10_heranca_e_polimorfismo/` | Herança, `virtual`, classes abstratas |
