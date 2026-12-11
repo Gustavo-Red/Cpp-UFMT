@@ -34,12 +34,19 @@ g++ nome_do_arquivo.cpp -o nome_do_arquivo
 
 ## Estrutura do repositório
 
-| Pasta | Conteúdo |
-|---|---|
-| `lista_primeiros_programas/`, `lista_expressoes_e_variaveis/`, `lista_decisao/`, `lista_repeticao/`, `lista_funcoes/` | Primeiros programas, expressões, decisão (`if`/`switch`), repetição (`for`/`while`) e funções |
-| `lista04_tipos_estruturados/` | `struct`, `enum` e estruturas de dados simples |
-| `lista05_ponteiros/` | Ponteiros, aritmética de ponteiros, `new`/`delete` |
-| `lista06_smart_pointers/` | `unique_ptr`, `shared_ptr`, `weak_ptr` (e listas, filas e pilhas) |
-| `lista07_classes/` | Classes, encapsulamento, construtores |
-| `lista08_construtores_e_operadores/` | Cópia profunda, destrutores, sobrecarga de operadores |
-| `lista10_heranca_e_polimorfismo/` | Herança, `virtual`, classes abstratas |
+Cada pasta `listaNN` corresponde à **Lista de Atividades da Aula NN** da disciplina (não existe lista 9: a Aula 9 foi junto com a 8).
+
+| Pasta | Assunto | Exercícios |
+|---|---|---|
+| [`lista01_cout_e_cin`](lista01_cout_e_cin/) | Saída e entrada de dados: cout e cin | 7 |
+| [`lista02_fundamentos_do_cpp`](lista02_fundamentos_do_cpp/) | Fundamentos do C++ | 7 |
+| [`lista03_decisao_e_repeticao`](lista03_decisao_e_repeticao/) | Decisão e repetição | 5 |
+| [`lista04_tipos_estruturados`](lista04_tipos_estruturados/) | Tipos estruturados em C++ | 8 |
+| [`lista05_ponteiros`](lista05_ponteiros/) | Ponteiros e memória dinâmica | 8 |
+| [`lista06_smart_pointers`](lista06_smart_pointers/) | Smart pointers, listas, filas e pilhas | 12 |
+| [`lista07_classes`](lista07_classes/) | Classes e encapsulamento | 11 |
+| [`lista08_construtores_e_operadores`](lista08_construtores_e_operadores/) | Construtores, cópia, destrutores e operadores | 12 |
+| [`lista10_heranca_e_polimorfismo`](lista10_heranca_e_polimorfismo/) | Herança e polimorfismo | 8 |
+| [`lista11_namespaces_excecoes_e_modularizacao`](lista11_namespaces_excecoes_e_modularizacao/) | Namespaces, exceções e modularização | 7 |
+| [`lista_55_exercicios`](lista_55_exercicios/) | Lista extra de exercícios básicos de C++ | — |
+| [`estudos_de_aula`](estudos_de_aula/) | Códigos de estudo feitos durante as aulas (não são exercícios das listas) | — |
