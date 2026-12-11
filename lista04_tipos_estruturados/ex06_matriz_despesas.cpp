@@ -29,7 +29,7 @@ int main(void) {
   }
 
   cout << "======================== Tabela de Despesas =======================" << endl;
-  cout << "Ano\Trimestre	1º Trim.	2º Trim.	3º Trim.	4º Trim." << endl;
+  cout << "Ano\\Trimestre	1º Trim.	2º Trim.	3º Trim.	4º Trim." << endl;
   cout << "-------------------------------------------------------------------" << endl;
 
   for (int i = 0; i < ANO; i++) {
