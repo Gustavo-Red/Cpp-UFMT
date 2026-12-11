@@ -10,10 +10,13 @@
 */
 
 #include <iostream>
+#include <memory>
 using namespace std;
 
 int main() {
-    // TODO: escreva sua solução aqui
+  unique_ptr<int> ptr = make_unique<int>(42);
 
-    return 0;
+  cout << "Valor apontado por ptr: " << *ptr << endl;
+
+  return 0;
 }
