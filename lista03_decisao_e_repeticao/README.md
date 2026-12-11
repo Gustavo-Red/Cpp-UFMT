@@ -1,6 +1,6 @@
 # Lista 3 — Decisão e repetição (Aula 3)
 
-Marque `[x]` quando terminar cada exercício.
+**5/5 exercícios feitos.**
 
 - [x] **Ex. 1** — Ano da Copa — `ex01_ano_da_copa.cpp`
 - [x] **Ex. 2** — Sequência Fibonacci — `ex02_sequencia_fibonacci.cpp`

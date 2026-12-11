@@ -1,6 +1,6 @@
 # Lista 1 — Saída e entrada de dados: cout e cin (Aula 1)
 
-Marque `[x]` quando terminar cada exercício.
+**7/7 exercícios feitos.**
 
 - [x] **Ex. 1** — Mensagem simples — `ex01_mensagem_simples.cpp`
 - [x] **Ex. 2** — Cadastro em duas linhas — `ex02_cadastro_em_duas_linhas.cpp`
