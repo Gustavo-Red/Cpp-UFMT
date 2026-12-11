@@ -29,6 +29,14 @@ public:
     fim = nullptr;
   }
 
+  ~fila_manual() {
+    while (!vazia()) {
+      no* temp = inicio;
+      inicio = inicio->proximo;
+      delete temp;
+    }
+  }
+
   // Verifica se a fila está vazia
   bool vazia() {
     return inicio == nullptr;
