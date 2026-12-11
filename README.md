@@ -36,7 +36,7 @@ g++ nome_do_arquivo.cpp -o nome_do_arquivo
 
 | Pasta | Conteúdo |
 |---|---|
-| `fundamentos/` | Primeiros programas, expressões, decisão (`if`/`switch`), repetição (`for`/`while`) e funções |
+| `lista_primeiros_programas/`, `lista_expressoes_e_variaveis/`, `lista_decisao/`, `lista_repeticao/`, `lista_funcoes/` | Primeiros programas, expressões, decisão (`if`/`switch`), repetição (`for`/`while`) e funções |
 | `lista04_tipos_estruturados/` | `struct`, `enum` e estruturas de dados simples |
 | `lista05_ponteiros/` | Ponteiros, aritmética de ponteiros, `new`/`delete` |
 | `lista06_smart_pointers/` | `unique_ptr`, `shared_ptr`, `weak_ptr` (e listas, filas e pilhas) |
